@@ -1,0 +1,12 @@
+.build-env/
+.builder-python/
+.dev-env/
+redist/
+build/
+dist/
+installer-output/
+__pycache__/
+*.pyc
+*.spec
+data/
+build-runs/
