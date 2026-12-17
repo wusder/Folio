@@ -1,0 +1,48 @@
+name: release
+on:
+  push:
+    tags: ['v*']
+permissions:
+  contents: write
+jobs:
+  windows:
+    runs-on: windows-2022
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.13', architecture: x64 }
+      - name: Build
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $PSNativeCommandUseErrorActionPreference = $true
+          $root = $PWD.Path
+          New-Item -ItemType Directory -Force redist, assets, out | Out-Null
+          function get($url, $file) { Invoke-WebRequest -Uri $url -OutFile $file }
+          get https://cdn.jsdelivr.net/npm/page-flip@2.0.7/dist/js/page-flip.browser.js assets/page-flip.browser.js
+          get https://raw.githubusercontent.com/Nodlik/StPageFlip/master/LICENSE assets/PAGE_FLIP_LICENSE.txt
+          get https://www.python.org/ftp/python/3.13.17/python-3.13.17-amd64.exe redist/python-3.13.17-amd64.exe
+          get 'https://go.microsoft.com/fwlink/p/?LinkId=2124703' redist/MicrosoftEdgeWebView2Setup.exe
+          get https://aka.ms/vs/17/release/vc_redist.x64.exe redist/vc_redist.x64.exe
+          python -m pip install -r requirements-build.txt
+          $a = @('--noconfirm','--onedir','--windowed','--name','Folio','--contents-directory','_internal',
+                 '--icon',"$root\assets\Folio.ico",'--paths',$root,'--specpath',"$root\out",
+                 '--distpath',"$root\out\dist",'--workpath',"$root\out\work",
+                 '--add-data',"$root\index.html;.",
+                 '--add-data',"$root\assets\page-flip.browser.js;assets",
+                 '--add-data',"$root\assets\PAGE_FLIP_LICENSE.txt;assets")
+          foreach ($m in 'webview','clr_loader','pythonnet','psutil','numpy','av','sherpa_onnx') { $a += '--collect-all', $m }
+          foreach ($m in 'webview.platforms.edgechromium','webview.platforms.winforms','clr') { $a += '--hidden-import', $m }
+          python -m PyInstaller @a app.py
+          $env:FOLIO_DIST_DIR = "$root\out\dist"
+          $env:FOLIO_SETUP_DIR = "$root\out\setup"
+          $env:FOLIO_PROJECT_DIR = $root
+          & "${env:ProgramFiles(x86)}\Inno Setup 6\ISCC.exe" /Qp Folio-Setup.iss
+      - name: Attach to release
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release view $env:GITHUB_REF_NAME *> $null
+          if ($LASTEXITCODE -ne 0) { gh release create $env:GITHUB_REF_NAME --title "Folio $env:GITHUB_REF_NAME" --generate-notes }
+          gh release upload $env:GITHUB_REF_NAME out/setup/Folio-Setup.exe --clobber
