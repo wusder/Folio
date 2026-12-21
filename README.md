@@ -53,7 +53,7 @@ Screenshots will be added here as the interface takes shape. Add your PNG images
 
 When the images are in place, remove the `<!--` and `-->` lines around the gallery below.
 
-<!--
+
 <p align="center">
   <img src="docs/screenshots/01-home.png" alt="Folio home screen" width="48%" />
   <img src="docs/screenshots/02-library.png" alt="Folio library" width="48%" />
@@ -66,7 +66,7 @@ When the images are in place, remove the `<!--` and `-->` lines around the galle
   <img src="docs/screenshots/05-statistics.png" alt="Folio reading statistics" width="48%" />
   <img src="docs/screenshots/06-liquid-glass.png" alt="Folio Liquid Glass interface" width="48%" />
 </p>
--->
+
 
 ## ✦ Design direction
 
