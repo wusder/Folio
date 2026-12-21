@@ -6,6 +6,9 @@
 
 A calm, modern reading experience that brings your library, books, audiobooks, and reading insights together in one place.
 
+[<img alt="English" src="https://img.shields.io/badge/EN-English-343A40?style=for-the-badge">](README.md) 
+[<img alt="Русский" src="https://img.shields.io/badge/RU-%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9-343A40?style=for-the-badge">](README.ru.md)
+
 ![Project status](https://img.shields.io/badge/status-in%20development-7C8CFF?style=flat-square)
 ![Focus](https://img.shields.io/badge/focus-reading%20experience-8A8F98?style=flat-square)
 ![Interface](https://img.shields.io/badge/interface-desktop%20%26%20mobile-8A8F98?style=flat-square)
@@ -39,9 +42,16 @@ Folio is actively developed. Its interface and interaction system continue to ev
 
 ## ✦ Screenshots
 
-Screenshots will be added here as the interface takes shape. The suggested gallery below is ready for your images.
+Screenshots will be added here as the interface takes shape. Add your PNG images to `docs/screenshots/` using these filenames:
 
-Add your PNG screenshots to `docs/screenshots/` using these filenames: `01-home.png`, `02-library.png`, `03-reader.png`, `04-audiobooks.png`, `05-statistics.png`, and `06-liquid-glass.png`. When the files are in place, remove the `<!--` and `-->` lines around the gallery below to display them.
+- `01-home.png` — home screen
+- `02-library.png` — book library
+- `03-reader.png` — reading view
+- `04-audiobooks.png` — audiobooks
+- `05-statistics.png` — reading statistics
+- `06-liquid-glass.png` — Liquid Glass interface
+
+When the images are in place, remove the `<!--` and `-->` lines around the gallery below.
 
 <!--
 <p align="center">
@@ -129,5 +139,7 @@ Folio is an evolving project. The next improvements are guided by usability, rel
 <div align="center">
 
 **FOLIO** · A little more room for reading.
+
+[Back to top](#folio) · [Русская версия](README.ru.md)
 
 </div>
