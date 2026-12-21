@@ -17,3 +17,33 @@ The optional realistic page-turn mode uses the vendored StPageFlip 2.0.7 bundle;
 Folio's optional Liquid Glass appearance is implemented locally with CSS backdrop filters and an SVG displacement filter; no remote visual-effect script or CDN is required.
 
 The downloaded Russian lexical package is based on Wiktionary data; the package documentation and its upstream licence/attribution information are available at the links above.
+
+## liquid-glass
+Стиль элементов управления вдохновлён https://github.com/bilalgursen/liquid-glass (MIT, © 2026 Bilal Abdullah Gürşen).
+
+
+В index.html включены Switch и RangeSlider из liquid-glass, React и UI SDK. Лицензия liquid-glass:
+
+MIT License
+
+Copyright (c) 2026 Bilal Abdullah Gürşen
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+Параметры преломления в glass-lens.tsx изменены (сила искажения, увеличение, без цветной каймы).
