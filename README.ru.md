@@ -53,7 +53,7 @@ Folio активно развивается. Интерфейс и систем�
 
 Когда изображения будут загружены, удали строки `<!--` и `-->` вокруг галереи ниже — GitHub начнёт отображать скриншоты.
 
-<!--
+
 <p align="center">
   <img src="docs/screenshots/01-home.png" alt="Главный экран Folio" width="48%" />
   <img src="docs/screenshots/02-library.png" alt="Библиотека Folio" width="48%" />
@@ -66,7 +66,7 @@ Folio активно развивается. Интерфейс и систем�
   <img src="docs/screenshots/05-statistics.png" alt="Статистика чтения Folio" width="48%" />
   <img src="docs/screenshots/06-liquid-glass.png" alt="Интерфейс Liquid Glass в Folio" width="48%" />
 </p>
--->
+
 
 ## ✦ Дизайн
 
