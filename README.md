@@ -46,19 +46,7 @@ Availability can differ by platform and build. In particular, Android does not b
 
 ## Screenshots and recordings
 
-Place screenshots and animated GIFs in `docs/screenshots/`. Use descriptive filenames; the following names are suggested, not mandatory:
 
-- `01-home.png` — home dashboard
-- `02-library.png` — book library
-- `03-reader.png` — reading view
-- `04-follow-along.gif` — narration following the selected line
-- `05-player.gif` — expanded playback controls
-- `06-liquid-glass.gif` — Liquid Glass interaction, if/when integrated
-- `07-android.png` — Android layout
-
-When the media files exist, remove the `<!--` and `-->` lines around the gallery. GitHub renders animated GIFs in the same way as embedded images.
-
-<!--
 <p align="center">
   <img src="docs/screenshots/01-home.png" alt="Folio home dashboard" width="48%" />
   <img src="docs/screenshots/02-library.png" alt="Folio book library" width="48%" />
@@ -71,7 +59,7 @@ When the media files exist, remove the `<!--` and `-->` lines around the gallery
   <img src="docs/screenshots/05-player.gif" alt="Folio expanded audio player" width="48%" />
   <img src="docs/screenshots/07-android.png" alt="Folio Android app" width="48%" />
 </p>
--->
+
 
 ## Technology and dependencies
 
