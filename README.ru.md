@@ -46,19 +46,7 @@
 
 ## Скриншоты и записи
 
-Скриншоты и анимированные GIF помещай в `docs/screenshots/`. Рекомендуемые имена:
 
-- `01-home.png` — главный экран
-- `02-library.png` — библиотека книг
-- `03-reader.png` — режим чтения
-- `04-follow-along.gif` — озвучка с подсветкой выбранной строки
-- `05-player.gif` — раскрытая панель плеера
-- `06-liquid-glass.gif` — взаимодействие Liquid Glass, если/когда оно будет интегрировано
-- `07-android.png` — мобильная версия Android
-
-Когда медиафайлы будут загружены, удали строки `<!--` и `-->` вокруг галереи. GitHub отображает анимированные GIF так же, как обычные изображения.
-
-<!--
 <p align="center">
   <img src="docs/screenshots/01-home.png" alt="Главный экран Folio" width="48%" />
   <img src="docs/screenshots/02-library.png" alt="Библиотека Folio" width="48%" />
@@ -71,7 +59,7 @@
   <img src="docs/screenshots/05-player.gif" alt="Раскрытый аудиоплеер Folio" width="48%" />
   <img src="docs/screenshots/07-android.png" alt="Folio для Android" width="48%" />
 </p>
--->
+
 
 ## Технологии и зависимости
 
